@@ -11,27 +11,9 @@ body {
   height: 100vh;
 }
 
-section {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-}
-
-button {
-  font-size: 48px;
-  margin: 1rem;
-  height: 64px;
-  min-width: 64px;
-}
-
-p {
-  font-size: 64px;
-  margin-bottom: 1rem;
-}
-
-input {
-  font-size: 64px;
-  text-align: center;
-  width: 128px;
+article {
+  border: 2px solid #000;
+  border-radius: 8px;
+  padding: 8px;
+  margin: 8px;
 }

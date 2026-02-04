@@ -1,10 +1,13 @@
-import Counter from "./features/counter/Counter";
+// import Counter from "./features/counter/Counter";
+import AddPostsForm from "./features/posts/AddPostsForm";
+import PostsList from "./features/posts/PostsList";
 
 function App() {
   return (
-    <div className="App">
-      <Counter />
-    </div>
+    <main className="App">
+      <AddPostsForm />
+      <PostsList />
+    </main>
   );
 }
 
